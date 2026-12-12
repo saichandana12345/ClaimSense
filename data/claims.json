@@ -1,0 +1,226 @@
+[
+    {
+        "claim_id": "CLM1001",
+        "customer": "Aarav Mehta",
+        "policy_number": "POL1001",
+        "policy_type": "Comprehensive",
+        "policy_valid_from": "2026-01-01",
+        "policy_valid_to": "2026-12-31",
+        "incident_date": "2026-11-10",
+        "submission_date": "2026-11-12",
+        "vehicle_type": "Car",
+        "vehicle_age": 3,
+        "claim_amount": 185000,
+        "repair_estimate": 185000,
+        "incident_description": "Vehicle hit a divider during heavy rain",
+        "additional_notes": "Accident occurred during heavy rain.",
+        "documents_submitted": [
+            "Driving License",
+            "Vehicle Registration",
+            "Policy Copy",
+            "Repair Estimate",
+            "Accident Photographs"
+        ],
+        "required_documents": [
+            "Driving License",
+            "Vehicle Registration",
+            "Policy Copy",
+            "Repair Estimate",
+            "Accident Photographs"
+        ],
+        "previous_claim_count": 1,
+        "investigation_status": "More Information Required"
+    },
+    {
+        "claim_id": "CLM1002",
+        "customer": "Riya Sen",
+        "policy_number": "POL1002",
+        "policy_type": "Third Party",
+        "policy_valid_from": "2026-02-01",
+        "policy_valid_to": "2027-01-31",
+        "incident_date": "2026-11-15",
+        "submission_date": "2026-11-17",
+        "vehicle_type": "Car",
+        "vehicle_age": 5,
+        "claim_amount": 92000,
+        "repair_estimate": 92000,
+        "incident_description": "Customer reports damage to own vehicle after collision",
+        "additional_notes": "Customer is requesting reimbursement for own vehicle repairs.",
+        "documents_submitted": [
+            "Driving License",
+            "Vehicle Registration",
+            "Policy Copy"
+        ],
+        "required_documents": [
+            "Driving License",
+            "Vehicle Registration",
+            "Policy Copy",
+            "Repair Estimate",
+            "Accident Photographs",
+            "Police Report"
+        ],
+        "previous_claim_count": 0,
+        "investigation_status": "Pending"
+    },
+    {
+        "claim_id": "CLM1003",
+        "customer": "Kabir Das",
+        "policy_number": "POL1003",
+        "policy_type": "Comprehensive",
+        "policy_valid_from": "2026-01-01",
+        "policy_valid_to": "2026-12-31",
+        "incident_date": "2026-11-05",
+        "submission_date": "2026-11-08",
+        "vehicle_type": "SUV",
+        "vehicle_age": 7,
+        "claim_amount": 375000,
+        "repair_estimate": 375000,
+        "incident_description": "Vehicle damaged while parked; no witness available",
+        "additional_notes": "Customer reports damage occurred on November 5, but garage notes mention November 7.",
+        "documents_submitted": [
+            "Driving License",
+            "Vehicle Registration",
+            "Policy Copy",
+            "Repair Estimate"
+        ],
+        "required_documents": [
+            "Driving License",
+            "Vehicle Registration",
+            "Policy Copy",
+            "Repair Estimate",
+            "Accident Photographs",
+            "Police Report"
+        ],
+        "previous_claim_count": 3,
+        "investigation_status": "Under Review"
+    },
+    {
+        "claim_id": "CLM1004",
+        "customer": "Neha Roy",
+        "policy_number": "POL1004",
+        "policy_type": "Comprehensive",
+        "policy_valid_from": "2026-03-01",
+        "policy_valid_to": "2027-02-28",
+        "incident_date": "2026-11-18",
+        "submission_date": "2026-11-19",
+        "vehicle_type": "Hatchback",
+        "vehicle_age": 2,
+        "claim_amount": 68000,
+        "repair_estimate": 68000,
+        "incident_description": "Minor accident; repair estimate submitted",
+        "additional_notes": "Customer reports a front bumper accident, but garage notes mention rear bumper damage.",
+        "documents_submitted": [
+            "Driving License",
+            "Vehicle Registration",
+            "Policy Copy",
+            "Repair Estimate",
+            "Accident Photographs"
+        ],
+        "required_documents": [
+            "Driving License",
+            "Vehicle Registration",
+            "Policy Copy",
+            "Repair Estimate",
+            "Accident Photographs"
+        ],
+        "previous_claim_count": 0,
+        "investigation_status": "Pending"
+    },
+    {
+        "claim_id": "CLM1005",
+        "customer": "Arjun Nair",
+        "policy_number": "POL1005",
+        "policy_type": "Zero Depreciation",
+        "policy_valid_from": "2026-01-01",
+        "policy_valid_to": "2026-12-31",
+        "incident_date": "2026-11-20",
+        "submission_date": "2026-11-21",
+        "vehicle_type": "Sedan",
+        "vehicle_age": 2,
+        "claim_amount": 240000,
+        "repair_estimate": 240000,
+        "incident_description": "Front-end damage after collision with another vehicle",
+        "additional_notes": "Customer submitted photographs and repair estimate.",
+        "documents_submitted": [
+            "Driving License",
+            "Vehicle Registration",
+            "Policy Copy",
+            "Repair Estimate",
+            "Accident Photographs",
+            "Police Report"
+        ],
+        "required_documents": [
+            "Driving License",
+            "Vehicle Registration",
+            "Policy Copy",
+            "Repair Estimate",
+            "Accident Photographs",
+            "Police Report"
+        ],
+        "previous_claim_count": 1,
+        "investigation_status": "Pending"
+    },
+    {
+        "claim_id": "CLM1006",
+        "customer": "Sana Khan",
+        "policy_number": "POL1006",
+        "policy_type": "Comprehensive",
+        "policy_valid_from": "2026-01-01",
+        "policy_valid_to": "2026-12-31",
+        "incident_date": "2026-11-22",
+        "submission_date": "2026-11-25",
+        "vehicle_type": "SUV",
+        "vehicle_age": 6,
+        "claim_amount": 480000,
+        "repair_estimate": 480000,
+        "incident_description": "Engine damage reported after driving through flooded road",
+        "additional_notes": "Water damage add-on coverage information is not available.",
+        "documents_submitted": [
+            "Driving License",
+            "Vehicle Registration",
+            "Policy Copy",
+            "Repair Estimate"
+        ],
+        "required_documents": [
+            "Driving License",
+            "Vehicle Registration",
+            "Policy Copy",
+            "Repair Estimate",
+            "Accident Photographs",
+            "Surveyor Report"
+        ],
+        "previous_claim_count": 1,
+        "investigation_status": "Pending"
+    },
+    {
+        "claim_id": "CLM1007",
+        "customer": "Dev Malhotra",
+        "policy_number": "POL1007",
+        "policy_type": "Third Party",
+        "policy_valid_from": "2026-01-01",
+        "policy_valid_to": "2026-12-31",
+        "incident_date": "2026-11-23",
+        "submission_date": "2026-11-24",
+        "vehicle_type": "Car",
+        "vehicle_age": 4,
+        "claim_amount": 120000,
+        "repair_estimate": 120000,
+        "incident_description": "Customer requests reimbursement for own vehicle repairs",
+        "additional_notes": "Customer has not provided details of damage to the third party vehicle.",
+        "documents_submitted": [
+            "Driving License",
+            "Vehicle Registration",
+            "Policy Copy"
+        ],
+        "required_documents": [
+            "Driving License",
+            "Vehicle Registration",
+            "Policy Copy",
+            "Repair Estimate",
+            "Third Party Details",
+            "Accident Photographs"
+        ],
+        "previous_claim_count": 2,
+        "investigation_status": "Pending"
+    }
+]

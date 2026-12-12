@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClaimSense - Motor Insurance Investigation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div>
+            <h1>ClaimSense</h1>
+            <p>AI-Powered Motor Insurance Investigation</p>
+        </div>
+        <span id="apiStatus" class="status">Checking API...</span>
+    </header>
+
+    <main class="container">
+
+        <!-- 1. DASHBOARD -->
+        <section class="panel" id="dashboard">
+            <h2>Dashboard</h2>
+
+            <div class="summary">
+                <div class="summary-card">
+                    <h3>Total Claims</h3>
+                    <p id="totalClaims">0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Claims Awaiting Review</h3>
+                    <p id="pendingClaims">0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>High-Risk Claims</h3>
+                    <p id="highRiskClaims">0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Claims with Missing Documents</h3>
+                    <p id="missingDocuments">0</p>
+                </div>
+            </div>
+
+            <h3>Insurance Claims</h3>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Claim ID</th>
+                            <th>Customer</th>
+                            <th>Policy Type</th>
+                            <th>Claim Amount</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="claimsTable"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 2. CLAIM SUBMISSION -->
+        <section class="panel" id="claimSubmission">
+            <h2>Claim Submission</h2>
+
+            <form id="claimForm" onsubmit="submitClaim(event)">
+
+                <label for="customer">Customer Name</label>
+                <input type="text" id="customer" required>
+
+                <label for="policy_number">Policy Number</label>
+                <input type="text" id="policy_number" required>
+
+                <label for="policy_type">Policy Type</label>
+                <select id="policy_type" required>
+                    <option value="">Select Policy Type</option>
+                    <option value="Comprehensive">Comprehensive</option>
+                    <option value="Third Party">Third Party</option>
+                    <option value="Zero Depreciation">Zero Depreciation</option>
+                </select>
+
+                <label for="policy_valid_from">Policy Valid From</label>
+                <input type="date" id="policy_valid_from" required>
+
+                <label for="policy_valid_to">Policy Valid To</label>
+                <input type="date" id="policy_valid_to" required>
+
+                <label for="incident_date">Incident Date</label>
+                <input type="date" id="incident_date" required>
+
+                <label for="vehicle_type">Vehicle Type</label>
+                <select id="vehicle_type" required>
+                    <option value="">Select Vehicle Type</option>
+                    <option value="Car">Car</option>
+                    <option value="SUV">SUV</option>
+                    <option value="Sedan">Sedan</option>
+                    <option value="Hatchback">Hatchback</option>
+                    <option value="Bike">Bike</option>
+                </select>
+
+                <label for="vehicle_age">Vehicle Age (Years)</label>
+                <input type="number" id="vehicle_age" min="0" required>
+
+                <label for="claim_amount">Claim Amount (₹)</label>
+                <input type="number" id="claim_amount" min="1" required>
+
+                <label for="repair_estimate">Repair Estimate (₹)</label>
+                <input type="number" id="repair_estimate" min="0" required>
+
+                <label for="incident_description">Incident Description</label>
+                <textarea id="incident_description" rows="4" required></textarea>
+
+                <label for="additional_notes">Additional Notes</label>
+                <textarea id="additional_notes" rows="3"></textarea>
+
+                <h3>Document Information</h3>
+
+                <label>
+                    <input type="checkbox" name="documents_submitted" value="Driving License">
+                    Driving License
+                </label>
+
+                <label>
+                    <input type="checkbox" name="documents_submitted" value="Vehicle Registration">
+                    Vehicle Registration
+                </label>
+
+                <label>
+                    <input type="checkbox" name="documents_submitted" value="Policy Copy">
+                    Policy Copy
+                </label>
+
+                <label>
+                    <input type="checkbox" name="documents_submitted" value="Repair Estimate">
+                    Repair Estimate
+                </label>
+
+                <label>
+                    <input type="checkbox" name="documents_submitted" value="Accident Photographs">
+                    Accident Photographs
+                </label>
+
+                <button type="submit">Submit Claim</button>
+            </form>
+
+            <pre id="submissionResult">Claim submission results will appear here.</pre>
+        </section>
+
+        <!-- 3. CLAIM INVESTIGATION -->
+        <section class="panel" id="claimInvestigation">
+            <h2>Claim Investigation</h2>
+
+            <p id="selectedClaim">Select a claim from the dashboard.</p>
+
+            <button type="button" onclick="analyseSelectedClaim()">
+                Analyse Claim
+            </button>
+
+            <button type="button" onclick="investigateSelectedClaim()">
+                Run Investigation Agent
+            </button>
+
+            <h3>AI Investigation Results</h3>
+
+            <pre id="analysisResult">Investigation results will appear here.</pre>
+        </section>
+
+        <!-- 4. INVESTIGATOR CHATBOT -->
+        <section class="panel" id="investigatorChatbot">
+            <h2>Investigator Chatbot</h2>
+
+            <div id="chatHistory" class="chat-history">
+                <p>Chat conversation will appear here.</p>
+            </div>
+
+            <label for="chatMessage">Enter your message</label>
+            <textarea id="chatMessage" rows="3"
+                placeholder="Ask about a claim, policy or investigation..."></textarea>
+
+            <button type="button" onclick="sendMessage()">Send Message</button>
+
+            <pre id="chatResult">Chatbot response will appear here.</pre>
+        </section>
+
+        <!-- 5. APPROVAL SECTION -->
+        <section class="panel" id="approvalSection">
+            <h2>Approval Section</h2>
+
+            <h3>AI Recommendation</h3>
+            <pre id="recommendation">Recommendation will appear here after claim investigation.</pre>
+
+            <h3>Supporting Evidence</h3>
+            <pre id="supportingEvidence">Supporting policy references and investigation evidence will appear here.</pre>
+
+            <label for="newStatus">Investigator Decision</label>
+            <select id="newStatus">
+                <option value="">Select Decision</option>
+                <option value="Approved">Approve Claim</option>
+                <option value="Rejected">Reject Claim</option>
+                <option value="More Information Required">Request Further Investigation</option>
+            </select>
+
+            <label class="approval-label">
+                <input type="checkbox" id="humanApproval">
+                I confirm this decision as a human investigator.
+            </label>
+
+            <button type="button" onclick="updateClaimStatus()">
+                Confirm Decision
+            </button>
+
+            <pre id="approvalResult">Approval results will appear here.</pre>
+        </section>
+
+        <!-- 6. ERROR AND LOADING STATES -->
+        <section class="panel" id="errorLoadingStates">
+            <h2>Error and Loading States</h2>
+
+            <p id="loadingMessage">Waiting for application response...</p>
+
+            <p id="errorMessage" role="alert">
+                No errors currently reported.
+            </p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

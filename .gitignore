@@ -1,0 +1,17 @@
+﻿venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+logs/
+*.log
+vector_store/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Backup files
+*_backup.py
+
+data/*_backup.json

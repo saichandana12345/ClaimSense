@@ -1,0 +1,35 @@
+# Motor Insurance Claim Timeline and Documentation Policy
+
+## 1. Claim Intimation
+The policyholder should inform the insurer about an accident or damage as soon as reasonably possible, following the insurer's claim notification procedure.
+
+## 2. Claim Submission
+The policyholder must submit the claim form and supporting documents requested by the insurer.
+
+## 3. Required Documents
+Depending on the claim type, the insurer may request:
+- Completed claim form
+- Insurance policy copy
+- Vehicle registration certificate
+- Valid driving licence
+- Accident photographs
+- Repair estimate
+- Police report or FIR, where applicable
+- Third-party information, where applicable
+- Surveyor report, where applicable
+- Repair invoices
+
+## 4. Document Verification
+The insurer should verify whether submitted documents are complete, readable, and consistent with the claim details.
+
+## 5. Missing Information
+If required documents are missing, the insurer may request additional information before proceeding.
+
+## 6. Conflicting Information
+Differences in incident dates, vehicle damage descriptions, accident locations, or supporting documents should be flagged for manual investigation.
+
+## 7. Claim Timeline
+Processing time depends on document completeness, survey requirements, investigation needs, and the applicable policy and regulatory requirements.
+
+## 8. Important Conditions
+Do not invent a claim deadline or processing period when it is not specified in the available policy documents. Refer unclear cases to an authorised human investigator.
